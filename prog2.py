@@ -1,19 +1,34 @@
-print("program to do arithmetical operations addition and division.") 
+print("Program to perform basic arithmetic operations") 
 
-# Addition of two numbers
+#User input for two numbers
 num1 = float(input("Enter first number: "))
 num2 = float(input("Enter second number: "))
+
+#Addition
 sum_result = num1 + num2
-print(f'The sum of {num1} and {num2} is: {sum_result}')
+print("Addition is:", sum_result)
 
+#Division
+Division_result = num1 / num2
+print("Division is:", Division_result)
 
+#Multiplication
+multiplication_result = num1 * num2
+print("Multiplication is:", multiplication_result)
 
-#DIVISION OF TWO NUMBERS
-num3 = float(input("Enter first number: "))
-num4 = float(input("Enter second number: "))
-if num4 == 0:
-    print("Error: Division by zero is not allowed.")
-else:
-    division_result = num3 / num4
-    print(f'The division of {num3} by {num4} is: {division_result}')
-    
+#Subtraction
+subtraction_result = num1 - num2
+print("Subtraction is:", subtraction_result)
+
+#Exponentiation
+exponentiation_result = num1 ** num2
+print("Exponentiation is:", exponentiation_result)
+
+#Modulus
+modulus_result = num1 % num2
+print("Modulus is:", modulus_result)
+
+#Floor Division
+floor_division_result = num1 // num2
+print("Floor Division is:", floor_division_result)
+
